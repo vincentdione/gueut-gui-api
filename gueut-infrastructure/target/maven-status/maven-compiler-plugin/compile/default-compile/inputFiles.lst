@@ -1,0 +1,12 @@
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/ListingJpaEntity.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/ListingSpringDataRepository.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/adapter/AnimalRepositoryAdapter.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/document/AnimalPdfTemplates.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/AnimalJpaEntity.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/adapter/BreederRepositoryAdapter.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/AnimalSpringDataRepository.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/BreederSpringDataRepository.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/jpa/BreederJpaEntity.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/persistence/adapter/ListingRepositoryAdapter.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/document/ITextPdfGenerator.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-infrastructure/src/main/java/com/gueut/infrastructure/security/KeycloakSecurityProvider.java

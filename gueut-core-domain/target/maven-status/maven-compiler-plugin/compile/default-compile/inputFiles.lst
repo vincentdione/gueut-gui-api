@@ -1,0 +1,10 @@
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/livestock/valueobjects/AnimalStatus.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/shared/Entity.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/livestock/valueobjects/AnimalGender.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/breeder/aggregate/Breeder.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/livestock/aggregate/Animal.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/livestock/valueobjects/Pedigree.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/shared/IdGenerator.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/livestock/valueobjects/AnimalType.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/marketplace/aggregate/Listing.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/main/java/com/gueut/domain/shared/ValueObject.java

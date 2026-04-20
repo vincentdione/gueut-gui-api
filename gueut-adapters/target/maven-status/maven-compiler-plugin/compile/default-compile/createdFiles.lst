@@ -1,0 +1,9 @@
+com/gueut/adapters/rest/dto/UpdateAnimalRequestDto.class
+com/gueut/adapters/rest/mapper/AnimalMapperImpl.class
+com/gueut/adapters/rest/controller/AnimalController.class
+com/gueut/adapters/rest/dto/AnimalResponseDto.class
+com/gueut/adapters/rest/dto/CreateAnimalRequestDto$CreateAnimalRequestDtoBuilder.class
+com/gueut/adapters/rest/dto/CreateAnimalRequestDto.class
+com/gueut/adapters/rest/dto/UpdateAnimalRequestDto$UpdateAnimalRequestDtoBuilder.class
+com/gueut/adapters/rest/dto/AnimalResponseDto$AnimalResponseDtoBuilder.class
+com/gueut/adapters/rest/mapper/AnimalMapper.class

@@ -1,0 +1,6 @@
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/dto/CreateAnimalRequestDto.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/dto/AnimalResponseDto.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/dto/UpdateAnimalRequestDto.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/dto/AnimalDto.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/mapper/AnimalMapper.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-adapters/src/main/java/com/gueut/adapters/rest/controller/AnimalController.java

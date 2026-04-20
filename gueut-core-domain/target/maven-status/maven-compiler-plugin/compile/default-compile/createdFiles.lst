@@ -1,0 +1,15 @@
+com/gueut/domain/livestock/valueobjects/AnimalType.class
+com/gueut/domain/livestock/aggregate/Animal.class
+com/gueut/domain/marketplace/aggregate/Listing$ListingBuilder.class
+com/gueut/domain/livestock/valueobjects/AnimalGender.class
+com/gueut/domain/breeder/aggregate/Breeder$BreederStatus.class
+com/gueut/domain/marketplace/aggregate/Listing$ListingStatus.class
+com/gueut/domain/livestock/valueobjects/Pedigree.class
+com/gueut/domain/livestock/aggregate/Animal$AnimalBuilder.class
+com/gueut/domain/breeder/aggregate/Breeder$BreederBuilder.class
+com/gueut/domain/shared/IdGenerator.class
+com/gueut/domain/livestock/valueobjects/AnimalStatus.class
+com/gueut/domain/shared/ValueObject.class
+com/gueut/domain/breeder/aggregate/Breeder.class
+com/gueut/domain/shared/Entity.class
+com/gueut/domain/marketplace/aggregate/Listing.class

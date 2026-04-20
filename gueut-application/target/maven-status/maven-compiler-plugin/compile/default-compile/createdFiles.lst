@@ -1,0 +1,16 @@
+com/gueut/application/ports/out/PdfGenerator.class
+com/gueut/application/usecases/listing/CreateListingCommand.class
+com/gueut/application/usecases/animal/ListAnimalsByTenantUseCase.class
+com/gueut/application/usecases/document/GenerateAnimalCertificateUseCase.class
+com/gueut/application/usecases/listing/PublishListingUseCase.class
+com/gueut/application/usecases/listing/CreateListingUseCase.class
+com/gueut/application/usecases/animal/GetAnimalUseCase.class
+com/gueut/application/ports/out/ListingRepository.class
+com/gueut/application/usecases/listing/PublishListingCommand.class
+com/gueut/application/usecases/animal/CreateAnimalUseCase.class
+com/gueut/application/ports/out/BreederRepository.class
+com/gueut/application/usecases/animal/CreateAnimalCommand.class
+com/gueut/application/ports/out/AnimalRepository.class
+com/gueut/application/ports/out/SecurityProvider.class
+com/gueut/application/usecases/animal/UpdateAnimalCommand.class
+com/gueut/application/usecases/animal/UpdateAnimalUseCase.class
