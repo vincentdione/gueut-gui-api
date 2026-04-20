@@ -1,0 +1,4 @@
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/test/java/com/gueut/domain/breeder/aggregate/BreederTest.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/test/java/com/gueut/domain/livestock/valueobjects/ValueObjectsTest.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/test/java/com/gueut/domain/marketplace/aggregate/ListingTest.java
+/home/v.dione/Bureau/ia/gueut-gui/backend/gueut-gui-api/gueut-core-domain/src/test/java/com/gueut/domain/livestock/aggregate/AnimalTest.java

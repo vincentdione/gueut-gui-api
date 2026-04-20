@@ -1,0 +1,7 @@
+com/gueut/domain/livestock/aggregate/AnimalTest.class
+com/gueut/domain/breeder/aggregate/BreederTest.class
+com/gueut/domain/livestock/valueobjects/PedigreeTest.class
+com/gueut/domain/livestock/valueobjects/AnimalGenderTest.class
+com/gueut/domain/marketplace/aggregate/ListingTest.class
+com/gueut/domain/livestock/valueobjects/AnimalTypeTest.class
+com/gueut/domain/livestock/valueobjects/AnimalStatusTest.class
